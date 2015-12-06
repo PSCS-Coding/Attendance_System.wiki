@@ -1,0 +1,1 @@
+It's simple to login to the Attendance System. Go to attendance.pscs.org. Once the page has loaded click on the "password" text box. Type in the student or admin password. This can be found in the student handbook. Once you have written in the password click on the "login" button.
